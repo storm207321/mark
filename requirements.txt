@@ -1,0 +1,16 @@
+# Core Speech & Audio Pipeline
+SpeechRecognition>=3.10.0
+sounddevice>=0.5.0
+numpy>=1.26.0
+pyttsx3>=2.90
+
+# Windows System Controller & Hardware
+psutil>=5.9.0
+screen-brightness-control>=0.27.0
+pycaw>=20240210
+comtypes>=1.4.0
+pyautogui>=0.9.54
+
+# Knowledge & Web Navigation
+wikipedia-api>=0.6.0
+requests>=2.31.0
